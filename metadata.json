@@ -1,0 +1,6 @@
+{
+  "name": "Todo List API",
+  "description": "RESTful Todo List API built with Python, FastAPI, Pydantic, and SQLite via SQLAlchemy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
